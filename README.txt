@@ -1,0 +1,1 @@
+Open index.html in Chrome or Edge. For hosting, upload index.html and the assets folder together. Resume is displayed in the site; downloading the PDF is optional. CAD uses WebGL, with static fallback.
