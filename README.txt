@@ -1,1 +1,1 @@
-Open index.html in Chrome or Edge. For hosting, upload index.html and the assets folder together. Resume is displayed in the site; downloading the PDF is optional. CAD uses WebGL, with static fallback.
+Upload all files directly into the root of the existing GitHub Pages repository. No assets folder is needed for this package. Open index.html in Chrome or Edge for local preview.
